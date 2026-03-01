@@ -1,0 +1,8 @@
+{
+  "status": "portfolio_showcase",
+  "competition": "Multi-Class Prediction of Obesity Risk (S4E2)",
+  "note": "Playground Series classification. Training data not included in repository. Download from Kaggle competition page.",
+  "technique": "XGBoost / LightGBM multi-class classification",
+  "data_required": "train.csv, test.csv from Kaggle playground-series-s4e2",
+  "model_file": "best_model.pkl (not yet generated - requires data download)"
+}
